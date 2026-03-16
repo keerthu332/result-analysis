@@ -1,0 +1,10 @@
+project_id = "ymponxglqjsiydidlppb"
+
+[functions.fetch-results]
+verify_jwt = false
+
+[functions.discover-results]
+verify_jwt = false
+
+[functions.health]
+verify_jwt = false
